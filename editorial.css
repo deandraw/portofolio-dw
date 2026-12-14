@@ -215,3 +215,7 @@
 .skill-card:hover .ai-logo.has-color .mono{opacity:0}
 .skill-card:hover .ai-logo .color{opacity:1}
 @media (hover:none){.ai-logo.has-color .mono{opacity:0}.ai-logo .color{opacity:1}}
+
+/* Pinned showcase: let the card track span the full viewport width instead of the centered content column */
+.hs .p-stick>.container{width:100%}
+.hs .p-viewport{width:100vw;margin-left:calc(50% - 50vw)}

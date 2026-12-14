@@ -294,34 +294,50 @@
       }
     },
     {
-      "id": "toko-elektronik",
-      "anchorId": "project-elektronik",
-      "name": "Website Toko Elektronik",
+      "id": "notchy",
+      "anchorId": "project-notchy",
+      "name": "Notchy Website",
+      "badge": {
+        "en": "App in development",
+        "id": "Aplikasi dalam pengembangan"
+      },
       "category": {
-        "en": "Admin & CRUD system",
-        "id": "Admin & CRUD system"
+        "en": "Product Website / Frontend Development",
+        "id": "Website Produk / Pengembangan Frontend"
       },
       "tags": [
-        "PHP",
-        "MySQL"
+        "HTML",
+        "CSS",
+        "JavaScript"
       ],
       "keywords": [
-        "electronics",
-        "elektronik",
-        "crud",
-        "admin",
-        "inventory",
-        "stok",
-        "manajemen produk",
-        "database",
-        "upload gambar",
-        "image upload"
+        "notchy",
+        "notch",
+        "windows",
+        "windows 11",
+        "landing page",
+        "product website",
+        "website produk",
+        "waitlist",
+        "frontend",
+        "front-end",
+        "interactive",
+        "interaktif",
+        "animation",
+        "animasi",
+        "netlify",
+        "vanilla",
+        "html",
+        "css",
+        "javascript"
       ],
       "description": {
-        "en": "An admin and product management website for an electronics store, with full CRUD for products, categories, pricing, image uploads, and database handling.",
-        "id": "Website admin dan manajemen produk untuk toko elektronik, dengan fitur CRUD produk, kategori, harga, upload gambar, dan pengelolaan database."
+        "en": "The product website for Notchy, a small interactive notch for the Windows desktop that is still in development. It includes an interactive hero demo with nine simulated modules, a Notch Studio customization concept, a roadmap, and waitlist and idea forms, built with plain HTML, CSS, and JavaScript.",
+        "id": "Website produk untuk Notchy, notch interaktif kecil untuk desktop Windows yang masih dalam pengembangan. Berisi demo hero interaktif dengan sembilan modul simulasi, konsep kustomisasi Notch Studio, roadmap, serta formulir waitlist dan ide, dibangun dengan HTML, CSS, dan JavaScript murni."
       },
-      "url": null
+      "image": "assets/images/notchy.jpg",
+      "github": "https://github.com/deandraw/notchy-website",
+      "url": "https://stirring-daifuku-e28a5d.netlify.app"
     }
   ],
   "experience": [
